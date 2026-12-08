@@ -1,0 +1,39 @@
+package chibirobo_fla
+{
+   import flash.display.MovieClip;
+   
+   [Embed(source="/_assets/assets.swf", symbol="symbol947")]
+   public dynamic class Shield_77 extends MovieClip
+   {
+      
+      public var hitBox:MovieClip;
+      
+      public var hitBox2:MovieClip;
+      
+      public var itemBox:MovieClip;
+      
+      public var self:ChibiExt;
+      
+      public function Shield_77()
+      {
+         super();
+         addFrameScript(0,this.frame1,3,this.frame4,9,this.frame10);
+      }
+      
+      internal function frame1() : *
+      {
+         this.self = SSF2API.getCharacter(this) as ChibiExt;
+      }
+      
+      internal function frame4() : *
+      {
+         this.gotoAndStop("loop");
+      }
+      
+      internal function frame10() : *
+      {
+         this.self.endAttack();
+      }
+   }
+}
+
